@@ -1,0 +1,77 @@
+# Android build output and local tooling state
+/Posture-Assessment-Android app/**/build/
+/Posture-Assessment-Android app/.gradle/
+/Posture-Assessment-Android app/.kotlin/
+/Posture-Assessment-Android app/.externalNativeBuild/
+/Posture-Assessment-Android app/.cxx/
+/Posture-Assessment-Android app/app/.externalNativeBuild/
+/Posture-Assessment-Android app/app/.cxx/
+/Posture-Assessment-Android app/local.properties
+/Posture-Assessment-Android app/captures/
+
+# Desktop dependencies, generated frontend output and Rust/Tauri output
+/Desktop app/Posture Assessment/node_modules/
+/Desktop app/Posture Assessment/dist/
+/Desktop app/Posture Assessment/dist-ssr/
+/Desktop app/Posture Assessment/.output/
+/Desktop app/Posture Assessment/.vinxi/
+/Desktop app/Posture Assessment/.tanstack/
+/Desktop app/Posture Assessment/.nitro/
+/Desktop app/Posture Assessment/target/
+/Desktop app/Posture Assessment/src-tauri/target/
+/Desktop app/Posture Assessment/src-tauri/gen/
+
+# IDE and machine-local files
+.idea/
+*.iml
+*.suo
+*.user
+*.local
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secret environment files; retain a non-secret example if provided
+.env
+.env.*
+!.env.example
+.dev.vars
+
+# Signing credentials, never source inputs
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+key.properties
+keystore.properties
+signing.properties
+
+# Local SQLite databases and their journals
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+
+# Temporary Office files and logs
+~$*
+*.tmp
+*.log
+
+# Release/install binaries belong in separately managed release artifacts
+*.apk
+*.aab
+*.idsig
+*.exe
+*.msi
+*.msix
+/release-artifacts/

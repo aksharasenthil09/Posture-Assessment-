@@ -1,0 +1,34 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Minimal desktop capability: core window/app defaults, scoped local SQLite access, and a native Save As dialog for local PDF export.",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "dialog:allow-save",
+    "fs:allow-write-file",
+    "fs:allow-remove",
+    "fs:allow-temp-write-recursive",
+    "fs:allow-temp-read-recursive",
+    {
+      "identifier": "opener:allow-open-path",
+      "allow": [{ "path": "$TEMP/**" }]
+    },
+    {
+      "identifier": "sql:allow-load",
+      "allow": [{ "path": "sqlite:posture-assessment.db" }]
+    },
+    {
+      "identifier": "sql:allow-select",
+      "allow": [{ "path": "sqlite:posture-assessment.db" }]
+    },
+    {
+      "identifier": "sql:allow-execute",
+      "allow": [{ "path": "sqlite:posture-assessment.db" }]
+    },
+    {
+      "identifier": "sql:allow-close",
+      "allow": [{ "path": "sqlite:posture-assessment.db" }]
+    }
+  ]
+}

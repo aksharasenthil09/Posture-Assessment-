@@ -1,0 +1,8 @@
+THIRD-PARTY NOTICES
+
+Posture Assessment incorporates third-party open-source components across its front ends, back ends, and native applications. These include user-interface libraries, software frameworks, fonts, and supporting runtime components used by the Android and Desktop applications. The project also uses the pretrained pose-landmark technology provided by MediaPipe Pose Landmarker.
+
+Each third-party component remains subject to its own copyright and license terms. Posture Assessment does not claim ownership of these components or of the pretrained MediaPipe model. The sections below identify the components included in the distributed applications and provide their applicable copyright notices and license texts.
+
+For information about MediaPipe Pose Landmarker, see:
+https://developers.google.com/edge/mediapipe/solutions/vision/pose_landmarker
