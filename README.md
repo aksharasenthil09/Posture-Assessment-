@@ -188,7 +188,7 @@ Results can change with camera angle, perspective, clothing, lighting, image fra
 
 The full project documentation is maintained separately so this README remains a concise introduction:
 
-- **Android — [Installation & User Guide](Android%20application%20User%20Guide.pdf)** and **[Technical Documentation](Android%20application%20Technical%20documentation.pdf)**
+- **Android — [Installation & User Guide](Android%20application%20User%20guide.pdf)** and **[Technical Documentation](Android%20application%20Technical%20documentation.pdf)**
 - **Windows Desktop — [Installation & User Guide](Desktop%20app%20User%20guide.pdf)** and **[Technical Documentation](Desktop%20app%20Technical%20documentation.pdf)**
 
 See these guides for setup details, screen-by-screen instructions, implementation notes and known limitations. Sample PDF reports are also available:
