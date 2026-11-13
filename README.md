@@ -212,7 +212,7 @@ ChatGPT (OpenAI) was used as a learning and technical support tool during the de
 ## Acknowledgements
 
 - **MediaPipe Pose:** The project uses Google's pretrained pose-landmark technology from [MediaPipe Pose Landmarker](https://developers.google.com/edge/mediapipe/solutions/vision/pose_landmarker).
-- **Professional feedback:** Thank you to Dr. Mayura Kudva (PT) for professional feedback on the Desktop app only. This feedback does not constitute clinical validation.
+- **Professional feedback:** Thank you to Dr. Mayura Kudva (PT) for professional feedback on the Desktop app only. This feedback does not constitute clinical validation. [Physiotherapist feedback letter](Physiotherapist%20review.pdf).
 - **Third-party components:** Verified copyright and license notices are collected in [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
 
 ## License
