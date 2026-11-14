@@ -165,6 +165,8 @@ The install/build scripts copy the MediaPipe WASM runtime from the installed dep
 Dr. Mayura Kudva (PT), of Physio4You–Scoliosis Rehab Centre, independently reviewed Posture Assessment desktop application and examined its measurement outputs. She noted that the measurements cover relevant features of posture and can provide a structured overview for posture awareness and education. She also identified the pelvic reference points used for hip alignment as an area needing refinement.
 Dr. Kudva felt that further refinement and appropriate validation would be needed for the project to develop into a useful educational tool.
 
+[Physiotherapist feedback letter](Physiotherapist%20review.pdf)
+
 ## Privacy, AI ethics and safety
 
 **Image Usage and Consent:** All demonstration images used in the desktop application are AI-generated and do not depict real patients. Photographs used to demonstrate the Android application were obtained with the informed consent of the individuals involved.
@@ -212,7 +214,7 @@ ChatGPT (OpenAI) was used as a learning and technical support tool during the de
 ## Acknowledgements
 
 - **MediaPipe Pose:** The project uses Google's pretrained pose-landmark technology from [MediaPipe Pose Landmarker](https://developers.google.com/edge/mediapipe/solutions/vision/pose_landmarker).
-- **Professional feedback:** Thank you to Dr. Mayura Kudva (PT) for professional feedback on the Desktop application. This feedback does not constitute clinical validation. [Physiotherapist feedback letter](Physiotherapist%20review.pdf).
+- **Professional feedback:** Thank you to Dr. Mayura Kudva (PT) for professional feedback on the Desktop application. This feedback does not constitute clinical validation.
 - **Third-party components:** Verified copyright and license notices are collected in [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
 
 ## License
